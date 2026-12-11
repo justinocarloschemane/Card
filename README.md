@@ -1,2 +1,2 @@
 # Card
-Cards — aplicação Django para gerir dados do Cartâo de estudante.
+Cards — aplicação Django para gerir dados do cartâo de estudante.
